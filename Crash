@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ship Crash on the Coast of Kerala</title>
+  <style>
+    body{
+      margin:0;
+      font-family:Arial, Helvetica, sans-serif;
+      background:#b91c1c;
+      color:#fff;
+      line-height:1.6;
+      padding:20px;
+    }
+    h1{
+      text-align:center;
+      font-size:2.2rem;
+      margin-bottom:20px;
+      color:#000;
+    }
+    p{
+      max-width:800px;
+      margin:10px auto;
+      font-size:1.1rem;
+      color:#3b82f6; /* Blue color for explaining paragraphs */
+    }
+    .container{
+      max-width:900px;
+      margin:0 auto;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Ship Crash on the Coast of Kerala</h1>
+    <p>A major maritime accident occurred off the coast of Kerala this week when a large cargo ship collided with submerged rocks near the shoreline. The crash has drawn national and international attention, raising concerns about safety procedures in the busy shipping lanes of the Arabian Sea.</p>
+
+    <p>According to initial reports, the vessel was carrying industrial supplies when it lost navigation control during the night. The impact created a loud noise that startled residents of nearby coastal towns. Fortunately, the crew members were quickly rescued by the Coast Guard and no immediate loss of life has been reported.</p>
+
+    <p>Environmentalists, however, are worried about the potential for oil spills and ecological damage. The Kerala government has launched an emergency cleanup effort, while local fishermen have been advised to stay clear of the affected zone until further notice. Authorities have also started a detailed investigation to determine whether negligence or technical malfunction led to the crash.</p>
+
+    <p>This incident has reignited the debate over maritime safety protocols, coastal monitoring, and the urgent need for improved navigation systems in one of India’s busiest maritime corridors.</p>
+  </div>
+</body>
+</html>
